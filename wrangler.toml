@@ -1,0 +1,7 @@
+name = "claude-3d-studio-mcp"
+main = "src/index.ts"
+compatibility_date = "2026-12-30"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+STUDIO_API_URL = "https://YOUR-STUDIO-BACKEND.example.com"
